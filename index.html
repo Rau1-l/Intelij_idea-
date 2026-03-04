@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelEdge | Скачать</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            backdrop-filter: blur(10px);
+            background: rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-weight: 800;
+            font-size: 24px;
+            background: linear-gradient(90deg, #a855f7, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: white;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a855f7;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 60px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #a855f7, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            margin-top: 20px;
+            font-size: 18px;
+            max-width: 600px;
+            opacity: 0.8;
+        }
+
+        .btn {
+            margin-top: 40px;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            background: linear-gradient(90deg, #a855f7, #6366f1);
+            color: white;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 10px 30px rgba(168,85,247,0.4);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(168,85,247,0.6);
+        }
+
+        .features {
+            padding: 120px 10% 80px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.1);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            opacity: 0.6;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IntelEdge</h1>
+    <nav>
+        <a href="#">Главная</a>
+        <a href="#features">Преимущества</a>
+        <a href="#download">Скачать</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Лучший инструмент нового поколения</h2>
+    <p>Скачайте IntelEdge прямо сейчас и получите максимальную производительность, современный дизайн и удобство использования.</p>
+    <a id="download" href="https://mega.nz/folder/2TAWTbwL#2noGfpSvzpIkJEP6idOD7Q" target="_blank" class="btn">Скачать сейчас</a>
+</section>
+
+<section id="features" class="features">
+    <div class="card">
+        <h3>⚡ Высокая скорость</h3>
+        <p>Оптимизирован для максимальной производительности и быстрой работы.</p>
+    </div>
+    <div class="card">
+        <h3>🎨 Премиум дизайн</h3>
+        <p>Современный минималистичный стиль с эффектами стекла и неона.</p>
+    </div>
+    <div class="card">
+        <h3>🔒 Безопасность</h3>
+        <p>Надежная и стабильная работа для всех пользователей.</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 IntelEdge. Все права защищены.
+</footer>
+
+</body>
+</html>
